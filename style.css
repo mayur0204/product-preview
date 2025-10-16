@@ -1,0 +1,126 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: hsl(30, 38%, 92%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Main Card Layout */
+.card {
+  display: flex;
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 10px;
+  overflow: hidden;
+  max-width: 600px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Image Section */
+.card-image {
+  background-image: url('image.jpg');
+  background-size: cover;
+  background-position: center;
+  width: 50%;
+}
+
+/* Text Section */
+.card-content {
+  padding: 2rem;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.product-category {
+  letter-spacing: 3px;
+  font-size: 0.75rem;
+  color: hsl(228, 12%, 48%);
+  margin-bottom: 1rem;
+}
+
+.product-title {
+  font-family: 'Fraunces', serif;
+  font-size: 1.75rem;
+  color: hsl(212, 21%, 14%);
+  margin-bottom: 1rem;
+}
+
+.product-description {
+  font-size: 0.9rem;
+  color: hsl(228, 12%, 48%);
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+/* Price Section */
+.price-section {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.price-current {
+  color: hsl(158, 36%, 37%);
+  font-family: 'Fraunces', serif;
+  font-size: 1.8rem;
+}
+
+.price-old {
+  text-decoration: line-through;
+  color: hsl(228, 12%, 48%);
+}
+
+/* Button */
+.add-to-cart {
+  background-color: hsl(158, 36%, 37%);
+  color: white;
+  border: none;
+  padding: 0.9rem;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: background-color 0.3s ease;
+}
+
+.add-to-cart:hover {
+  background-color: hsl(158, 36%, 27%);
+}
+
+.add-to-cart img {
+    
+  width: 18px;
+}
+
+/* Responsive Layout */
+@media (max-width: 600px) {
+  .card {
+    flex-direction: column;
+    max-width: 90%;
+  }
+
+  .card-image {
+    width: 100%;
+    height: 240px;
+  }
+
+  .card-content {
+    width: 100%;
+    padding: 1.5rem;
+  }
+}
+
